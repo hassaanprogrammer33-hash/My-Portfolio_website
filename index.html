@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My personal portfolio website</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- icons -->
+    <div class="icons">
+      <i class="bi bi-whatsapp icon" style="top: 11%; left: 18%"></i>
+      <i class="bi bi-youtube icon" style="top: 60%; left: 90%"></i>
+      <i class="bi bi-facebook icon" style="top: 25%; left: 75%"></i>
+      <i class="bi bi-instagram icon" style="top: 80%; left: 12%"></i>
+      <i class="bi bi-twitter-x icon" style="top: 15%; left: 45%"></i>
+      <i class="bi bi-tiktok icon" style="top: 70%; left: 55%"></i>
+      <i class="bi bi-telegram icon" style="top: 35%; left: 85%"></i>
+      <i class="bi bi-discord icon" style="top: 90%; left: 40%"></i>
+      <i class="bi bi-github icon" style="top: 8%; left: 65%"></i>
+      <i class="bi bi-linkedin icon" style="top: 50%; left: 5%"></i>
+
+      <i class="bi bi-google icon" style="top: 20%; left: 30%"></i>
+      <i class="bi bi-apple icon" style="top: 75%; left: 80%"></i>
+      <i class="bi bi-microsoft icon" style="top: 42%; left: 70%"></i>
+      <i class="bi bi-amazon icon" style="top: 5%; left: 90%"></i>
+      <i class="bi bi-paypal icon" style="top: 65%; left: 25%"></i>
+      <i class="bi bi-spotify icon" style="top: 30%; left: 10%"></i>
+      <i class="bi bi-cloud icon" style="top: 55%; left: 35%"></i>
+      <i class="bi bi-wifi icon" style="top: 85%; left: 65%"></i>
+      <i class="bi bi-bluetooth icon" style="top: 18%; left: 82%"></i>
+      <i class="bi bi-camera icon" style="top: 45%; left: 50%"></i>
+
+      <i class="bi bi-house icon" style="top: 92%; left: 8%"></i>
+      <i class="bi bi-heart icon" style="top: 13%; left: 55%"></i>
+      <i class="bi bi-star icon" style="top: 38%; left: 20%"></i>
+      <i class="bi bi-bell icon" style="top: 72%; left: 42%"></i>
+      <i class="bi bi-envelope icon" style="top: 28%; left: 95%"></i>
+      <i class="bi bi-chat icon" style="top: 58%; left: 15%"></i>
+      <i class="bi bi-search icon" style="top: 82%; left: 88%"></i>
+      <i class="bi bi-gear icon" style="top: 48%; left: 78%"></i>
+      <i class="bi bi-person icon" style="top: 10%; left: 5%"></i>
+      <i class="bi bi-cart icon" style="top: 68%; left: 72%"></i>
+
+      <i class="bi bi-bag icon" style="top: 23%; left: 60%"></i>
+      <i class="bi bi-wallet icon" style="top: 88%; left: 30%"></i>
+      <i class="bi bi-credit-card icon" style="top: 33%; left: 48%"></i>
+      <i class="bi bi-currency-dollar icon" style="top: 77%; left: 5%"></i>
+      <i class="bi bi-currency-euro icon" style="top: 12%; left: 72%"></i>
+      <i class="bi bi-currency-bitcoin icon" style="top: 52%; left: 92%"></i>
+      <i class="bi bi-graph-up icon" style="top: 95%; left: 58%"></i>
+      <i class="bi bi-bar-chart icon" style="top: 40%; left: 3%"></i>
+      <i class="bi bi-pie-chart icon" style="top: 62%; left: 82%"></i>
+      <i class="bi bi-calculator icon" style="top: 7%; left: 38%"></i>
+
+      <i class="bi bi-calendar icon" style="top: 36%; left: 65%"></i>
+      <i class="bi bi-clock icon" style="top: 84%; left: 18%"></i>
+      <i class="bi bi-alarm icon" style="top: 16%; left: 25%"></i>
+      <i class="bi bi-stopwatch icon" style="top: 56%; left: 62%"></i>
+      <i class="bi bi-hourglass icon" style="top: 74%; left: 92%"></i>
+      <i class="bi bi-check-circle icon" style="top: 27%; left: 40%"></i>
+      <i class="bi bi-x-circle icon" style="top: 47%; left: 88%"></i>
+      <i class="bi bi-plus-circle icon" style="top: 3%; left: 15%"></i>
+      <i class="bi bi-dash-circle icon" style="top: 63%; left: 50%"></i>
+      <i class="bi bi-question-circle icon" style="top: 91%; left: 75%"></i>
+
+      <i class="bi bi-info-circle icon" style="top: 22%; left: 8%"></i>
+      <i
+        class="bi bi-exclamation-triangle icon"
+        style="top: 43%; left: 30%"
+      ></i>
+      <i class="bi bi-shield icon" style="top: 78%; left: 60%"></i>
+      <i class="bi bi-lock icon" style="top: 34%; left: 93%"></i>
+      <i class="bi bi-unlock icon" style="top: 69%; left: 10%"></i>
+      <i class="bi bi-key icon" style="top: 57%; left: 45%"></i>
+      <i class="bi bi-eye icon" style="top: 9%; left: 78%"></i>
+      <i class="bi bi-eye-slash icon" style="top: 87%; left: 85%"></i>
+      <i class="bi bi-trash icon" style="top: 31%; left: 5%"></i>
+      <i class="bi bi-pencil icon" style="top: 71%; left: 35%"></i>
+
+      <i class="bi bi-download icon" style="top: 19%; left: 68%"></i>
+      <i class="bi bi-upload icon" style="top: 49%; left: 22%"></i>
+      <i class="bi bi-share icon" style="top: 94%; left: 15%"></i>
+      <i class="bi bi-link-45deg icon" style="top: 37%; left: 75%"></i>
+      <i class="bi bi-bookmark icon" style="top: 61%; left: 4%"></i>
+      <i class="bi bi-folder icon" style="top: 11%; left: 88%"></i>
+      <i class="bi bi-file-earmark icon" style="top: 53%; left: 72%"></i>
+      <i class="bi bi-image icon" style="top: 81%; left: 48%"></i>
+      <i class="bi bi-music-note icon" style="top: 26%; left: 58%"></i>
+      <i class="bi bi-play-circle icon" style="top: 44%; left: 15%"></i>
+
+      <i class="bi bi-pause-circle icon" style="top: 67%; left: 25%"></i>
+      <i class="bi bi-stop-circle icon" style="top: 6%; left: 50%"></i>
+      <i class="bi bi-volume-up icon" style="top: 76%; left: 70%"></i>
+      <i class="bi bi-mic icon" style="top: 32%; left: 18%"></i>
+      <i class="bi bi-headphones icon" style="top: 86%; left: 55%"></i>
+      <i class="bi bi-tv icon" style="top: 17%; left: 95%"></i>
+      <i class="bi bi-laptop icon" style="top: 54%; left: 8%"></i>
+      <i class="bi bi-phone icon" style="top: 73%; left: 50%"></i>
+      <i class="bi bi-tablet icon" style="top: 24%; left: 85%"></i>
+      <i class="bi bi-keyboard icon" style="top: 96%; left: 35%"></i>
+
+      <i class="bi bi-car-front icon" style="top: 39%; left: 55%"></i>
+      <i class="bi bi-bicycle icon" style="top: 83%; left: 25%"></i>
+      <i class="bi bi-airplane icon" style="top: 14%; left: 35%"></i>
+      <i class="bi bi-train-front icon" style="top: 46%; left: 70%"></i>
+      <i class="bi bi-bus-front icon" style="top: 59%; left: 30%"></i>
+      <i class="bi bi-rocket icon" style="top: 89%; left: 70%"></i>
+      <i class="bi bi-globe icon" style="top: 29%; left: 50%"></i>
+      <i class="bi bi-map icon" style="top: 64%; left: 95%"></i>
+      <i class="bi bi-geo-alt icon" style="top: 2%; left: 75%"></i>
+      <i class="bi bi-compass icon" style="top: 79%; left: 10%"></i>
+
+      <i class="bi bi-sun icon" style="top: 21%; left: 92%"></i>
+      <i class="bi bi-moon icon" style="top: 41%; left: 42%"></i>
+      <i class="bi bi-lightning icon" style="top: 66%; left: 78%"></i>
+      <i class="bi bi-fire icon" style="top: 93%; left: 45%"></i>
+      <i class="bi bi-snow icon" style="top: 52%; left: 3%"></i>
+      <i class="bi bi-tree icon" style="top: 35%; left: 90%"></i>
+      <i class="bi bi-flower1 icon" style="top: 97%; left: 82%"></i>
+      <i class="bi bi-cup-hot icon" style="top: 57%; left: 75%"></i>
+      <i class="bi bi-emoji-smile icon" style="top: 18%; left: 12%"></i>
+      <i class="bi bi-emoji-heart-eyes icon" style="top: 70%; left: 88%"></i>
+
+      <!-- <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-youtube"></i>
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-twitter-x"></i>
+        <i class="bi bi-tiktok"></i>
+        <i class="bi bi-telegram"></i>
+        <i class="bi bi-discord"></i>
+        <i class="bi bi-github"></i>
+        <i class="bi bi-linkedin"></i>
+
+        <i class="bi bi-google"></i>
+        <i class="bi bi-apple"></i>
+        <i class="bi bi-microsoft"></i>
+        <i class="bi bi-amazon"></i>
+        <i class="bi bi-paypal"></i>
+        <i class="bi bi-spotify"></i>
+        <i class="bi bi-cloud"></i>
+        <i class="bi bi-wifi"></i>
+        <i class="bi bi-bluetooth"></i>
+        <i class="bi bi-camera"></i>
+
+        <i class="bi bi-house"></i>
+        <i class="bi bi-heart"></i>
+        <i class="bi bi-star"></i>
+        <i class="bi bi-bell"></i>
+        <i class="bi bi-envelope"></i>
+        <i class="bi bi-chat"></i>
+        <i class="bi bi-search"></i>
+        <i class="bi bi-gear"></i>
+        <i class="bi bi-person"></i>
+        <i class="bi bi-cart"></i>
+
+        <i class="bi bi-bag"></i>
+        <i class="bi bi-wallet"></i>
+        <i class="bi bi-credit-card"></i>
+        <i class="bi bi-currency-dollar"></i>
+        <i class="bi bi-currency-euro"></i>
+        <i class="bi bi-currency-bitcoin"></i>
+        <i class="bi bi-graph-up"></i>
+        <i class="bi bi-bar-chart"></i>
+        <i class="bi bi-pie-chart"></i>
+        <i class="bi bi-calculator"></i>
+
+        <i class="bi bi-calendar"></i>
+        <i class="bi bi-clock"></i>
+        <i class="bi bi-alarm"></i>
+        <i class="bi bi-stopwatch"></i>
+        <i class="bi bi-hourglass"></i>
+        <i class="bi bi-check-circle"></i>
+        <i class="bi bi-x-circle"></i>
+        <i class="bi bi-plus-circle"></i>
+        <i class="bi bi-dash-circle"></i>
+        <i class="bi bi-question-circle"></i>
+
+        <i class="bi bi-info-circle"></i>
+        <i class="bi bi-exclamation-triangle"></i>
+        <i class="bi bi-shield"></i>
+        <i class="bi bi-lock"></i>
+        <i class="bi bi-unlock"></i>
+        <i class="bi bi-key"></i>
+        <i class="bi bi-eye"></i>
+        <i class="bi bi-eye-slash"></i>
+        <i class="bi bi-trash"></i>
+        <i class="bi bi-pencil"></i>
+
+        <i class="bi bi-download"></i>
+        <i class="bi bi-upload"></i>
+        <i class="bi bi-share"></i>
+        <i class="bi bi-link-45deg"></i>
+        <i class="bi bi-bookmark"></i>
+        <i class="bi bi-folder"></i>
+        <i class="bi bi-file-earmark"></i>
+        <i class="bi bi-image"></i>
+        <i class="bi bi-music-note"></i>
+        <i class="bi bi-play-circle"></i>
+
+        <i class="bi bi-pause-circle"></i>
+        <i class="bi bi-stop-circle"></i>
+        <i class="bi bi-volume-up"></i>
+        <i class="bi bi-mic"></i>
+        <i class="bi bi-headphones"></i>
+        <i class="bi bi-tv"></i>
+        <i class="bi bi-laptop"></i>
+        <i class="bi bi-phone"></i>
+        <i class="bi bi-tablet"></i>
+        <i class="bi bi-keyboard"></i>
+
+        <i class="bi bi-car-front"></i>
+        <i class="bi bi-bicycle"></i>
+        <i class="bi bi-airplane"></i>
+        <i class="bi bi-train-front"></i>
+        <i class="bi bi-bus-front"></i>
+        <i class="bi bi-rocket"></i>
+        <i class="bi bi-globe"></i>
+        <i class="bi bi-map"></i>
+        <i class="bi bi-geo-alt">ik</i>
+        <i class="bi bi-compass"></i> -->
+    </div>
+
+    <div class="hero-section" id="home">
+      <nav class="navbar" id="top">
+        <div class="username">
+          <h2 class="font-ops">Hassaan</h2>
+        </div>
+
+        <div class="hamburger">
+          <i class="bi bi-list list"></i>
+          <i class="bi bi-x cross"></i>
+        </div>
+
+        <ul class="menu-items">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#project">Project</a>
+          <a href="#contact">Contact</a>
+        </ul>
+
+        <div class="resume">
+          <h2 class="font-ops">Resume</h2>
+        </div>
+      </nav>
+      <h5 class="intro">Hey! I'm</h5>
+      <h1 class="font-ops name">Hassaan Sarwat</h1>
+      <h5>
+        <span id="changing-text">Web Developer</span>
+        <span id="cursor">|</span>
+      </h5>
+      <p>
+        A Web developer specialized in making Full Stack WebApps, using the most
+        popular Teck Stacks in demand! My DNA's a little different since coding
+        is being encoded in it!
+      </p>
+      <div class="logo-icons text-green">
+        <a
+          href="https://wa.me/923488509977"
+          target="_blank"
+          class="social-link"
+        >
+          <i class="bi bi-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+
+        <a
+          href="https://github.com/hassaanprogrammer33-hash"
+          target="_blank"
+          class="social-link"
+        >
+          <i class="bi bi-github"></i>
+          <span>GitHub</span>
+        </a>
+
+        <a
+          href="https://www.instagram.com/hassaanprogrammer33/"
+          target="_blank"
+          class="social-link"
+        >
+          <i class="bi bi-instagram"></i>
+          <span>Instagram</span>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/muhammad-hassaan2026/"
+          target="_blank"
+          class="social-link"
+        >
+          <i class="bi bi-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+
+        <a
+          href="https://x.com/hassaanprogramm"
+          target="_blank"
+          class="social-link"
+        >
+          <i class="bi bi-twitter-x"></i>
+          <span>Twitter</span>
+        </a>
+      </div>
+    </div>
+    <div class="about" id="about">
+      <div class="top">
+        <div class="line"></div>
+        <h5 class="font-ops about-top">About Me</h5>
+      </div>
+      <div class="bottom">
+        <div class="image">
+          <div class="blob"></div>
+          <img
+            src="ChatGPT Image Sep 6, 2026, 10_40_37 AM.png"
+            alt=""
+            width="100%"
+          />
+        </div>
+        <p class="paragraph">
+          Peace be upon you! I am <span class="green">Hassaan Sarwat</span>, a
+          passionate Full Stack Web Developer who believes in consistency,
+          dedication, and continuous learning. My journey has taught me the
+          importance of hard work, discipline, and effective time management. I
+          always strive to give my best to every task and turn challenges into
+          opportunities for growth.
+          <br>
+          <br>
+           I started my Web Development journey in 2026
+          with <span class="green">Code With Harry</span>, whose tutorials
+          introduced me to this field. Later,
+
+          
+          <span class="green">sir Hasan Tariq </span> guided me throughout my
+          learning journey, teaching me Web Development from the fundamentals to
+          as an MEARN && Full Stack Developer and helping me strengthen my concepts through practical
+          learning. I enjoy building projects, solving problems, and
+          continuously improving my skills. For me, every project is an
+          opportunity to learn something new and become a better developer. And
+          this is just the beginning!
+        </p>
+      </div>
+    </div>
+    <div class="technologies" id="tech">
+      <div class="upper">
+        <h5 class="font-ops">Technologies I'm working on!</h5>
+        <div class="line"></div>
+      </div>
+      <div class="lower">
+        <div class="background">
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/001/416/705/small/html5-emblem-orange-shield-and-white-text-vector.jpg"
+            alt=""
+            width="30px"
+          />
+          <h5>HTML</h5>
+        </div>
+
+        <div class="background">
+          <img
+            src="https://t4.ftcdn.net/jpg/00/75/92/23/360_F_75922336_Jz2QgNOx7dnRea9ZI6yQTDtn1vHq5ejF.jpg"
+            alt=""
+            width="30px"
+          />
+          <h5>CSS</h5>
+        </div>
+
+        <div class="background">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/250px-Unofficial_JavaScript_logo_2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail"
+            alt=""
+            width="30px"
+          />
+          <h5>JS</h5>
+        </div>
+        <div class="background">
+          <img
+            src="https://cdn.iconscout.com/icon/free/png-256/free-react-icon-svg-download-png-282599.png?f=webp"
+            alt=""
+            width="30px"
+          />
+          <h5>React</h5>
+        </div>
+
+        <div class="background">
+          <img
+            src="https://www.svgrepo.com/show/374118/tailwind.svg"
+            alt=""
+            width="30px"
+          />
+          <h5>Tailwind CSS</h5>
+        </div>
+
+        <div class="background">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7bdip4HQZAyzat_loHmuXmqQPUUH16tfIo1Fix4v86o_ZRZZm3HTgqrwX&s=10"
+            alt=""
+            width="30px"
+          />
+          <h5>Monogo DB</h5>
+        </div>
+        <div class="background">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4awEmh2kaQ74fMZNLetOPs-ItoHZTdcfhXGYGLVkT4Dkp2Xz8s3iewv6&s=10"
+            alt=""
+            width="30px"
+          />
+          <h5>Express JS</h5>
+        </div>
+
+        <div class="background">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0D5HJuaBnj0jysafo0n2NOEF6ZHbi6RlX-lzLSu9rnE8W79dxJumNp8et&s=10"
+            alt=""
+            width="30px"
+          />
+          <h5>Node JS</h5>
+        </div>
+
+        <div class="background">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmGDYiYbo5qcdsQGoOxg0C54zasZCJRDFoVqnjefWfFg&s=10"
+            alt=""
+            width="30px"
+          />
+          <h5>Bootstrap</h5>
+        </div>
+        <div class="background">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/c/c1/PHP_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+            alt=""
+            width="30px"
+          />
+          <h5>PHP</h5>
+        </div>
+        <div class="background">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMP2Dut_ssqoyrdJ6UbdYpHXY0sIcufej8QiArCdytfw&s=10"
+            alt=""
+            width="30px"
+          />
+          <h5>MY SQL</h5>
+        </div>
+        <div class="background">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqZmc7SVI5biCYl2cgbuU5nQuq_KDs2TAbNJ0Y-Xx4QLiopp2RqG0Qgr_r&s=10"
+            alt=""
+            width="30px"
+          />
+          <h5>PHP Laravel</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="projects" id="project">
+      <div class="Projectupper">
+        <h5 class="font-ops">Projects</h5>
+        <div class="line"></div>
+      </div>
+
+      <div class="project-container">
+        <div class="swiper projectsSwiper">
+          <div class="swiper-wrapper">
+            <!-- Project 1 -->
+            <div class="swiper-slide project-card">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNYWSIege6TiztxUrgRlx1FbuXByZeZaZsnmvwU5QzRCVwBovBvc4ooiI&s=10"
+                alt=""
+              />
+              <a
+                href=" https://color-generator-sable-theta.vercel.app/"
+                target="_blank"
+              >
+                <i data-lucide="external-link"></i>
+              </a>
+              <div class="project-details hide">
+                <div
+                  class="project-title"
+                  style="
+                    background-color: rgba(46, 204, 113, 0.15);
+                    color: #2ecc71;
+                    padding: 10px 24px;
+                    border-radius: 10px;
+                    display: inline-block;
+                    font-size: 22px;
+                    font-weight: bold;
+                  "
+                >
+                  Color Generator
+                </div>
+
+                <div class="project-technologies">
+                  <span>React.js</span>
+                  <span>Values.js</span>
+                  <span>Tailwind.CSS</span>
+                  <span>React icons</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="swiper-slide project-card">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRN7ucPZz2tZ-x1G1NCdVxXYQDnVUf6EPyoi2u_H1iDm4_56-i70fVVe8&s=10"
+                alt="LMS"
+              />
+              <a href="https://lmssano.free.nf/" target="_blank">
+                <i data-lucide="external-link"></i>
+              </a>
+              <div class="project-details hide">
+                <div
+                  class="project-title"
+                  style="
+                    background-color: rgba(46, 204, 113, 0.15);
+                    color: #2ecc71;
+                    padding: 10px 24px;
+                    border-radius: 10px;
+                    display: inline-block;
+                    font-size: 22px;
+                    font-weight: bold;
+                  "
+                >
+                  LMS
+                </div>
+
+                <div class="project-technologies">
+                  <span>PHP</span>
+                  <span>My SQL</span>
+                  <span>JavaScript</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="swiper-slide project-card">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8zCWMtBcsC7wATXnEqO8yahKt4mqPMG4F8vaNW0Dorg&s=10"
+                alt="Project 3"
+              />
+
+              <a href="https://sano-ecommerence.vercel.app/" target="_blank">
+                <i data-lucide="external-link"></i>
+              </a>
+
+              <div class="project-details hide">
+                <div
+                  class="project-title"
+                  style="
+                    background-color: rgba(46, 204, 113, 0.15);
+                    color: #2ecc71;
+                    padding: 10px 24px;
+                    border-radius: 10px;
+                    display: inline-block;
+                    font-size: 22px;
+                    font-weight: bold;
+                  "
+                >
+                  Sano E-commerence Website
+                </div>
+
+                <div class="project-technologies">
+                  <span>React.js</span>
+                  <span>Tailwind CSS</span>
+                  <span>React icons</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="swiper-slide project-card">
+              <img
+                src="https://yookkan.com/wp-content/uploads/2019/02/todolist-vert.png"
+                alt="Project 4"
+              />
+              <a
+                href="https://react-todo-list-lake-sigma.vercel.app/"
+                target="_blank"
+              >
+                <i data-lucide="external-link"></i>
+              </a>
+              <div class="project-details hide">
+                <div
+                  class="project-title"
+                  style="
+                    background-color: rgba(46, 204, 113, 0.15);
+                    color: #2ecc71;
+                    padding: 10px 24px;
+                    border-radius: 10px;
+                    display: inline-block;
+                    font-size: 22px;
+                    font-weight: bold;
+                  "
+                >
+                  To Do List
+                </div>
+
+                <div class="project-technologies">
+                  <span>React.Js</span>
+                  <span>Tailwind.CSS</span>
+                  <span>React icons</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="swiper-slide project-card">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQikiOGxSGwm9EPDoDK-FPpSNWQE_pJrZz-nGya5UGv6iwrQfp35QkQnP0&s=10"
+              />
+              <a
+                href="https://expense-tracker-silk-five-64.vercel.app/"
+                target="_blank"
+              >
+                <i data-lucide="external-link" style="color: black"> </i>
+              </a>
+              <div class="project-details hide">
+                <div
+                  class="project-title"
+                  style="
+                    background-color: rgba(46, 204, 113, 0.15);
+                    color: #2ecc71;
+                    padding: 10px 24px;
+                    border-radius: 10px;
+                    display: inline-block;
+                    font-size: 22px;
+                    font-weight: bold;
+                  "
+                >
+                  Expense Tracker
+                </div>
+
+                <div class="project-technologies">
+                  <span>JavaScript</span>
+                  <span>Bootstrap</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="swiper-slide project-card">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-KuUVxkKtKSqzYUbD6Q9tgM2yLOWSKO66Uix5z5Zujg&s"
+                alt="Project 6"
+              />
+              <a
+                href="https://multi-controlled-inputs.vercel.app/"
+                target="_blank"
+              >
+                <i data-lucide="external-link" style="color: black"></i>
+              </a>
+              <div class="project-details hide">
+                <div
+                  class="project-title"
+                  style="
+                    background-color: rgba(46, 204, 113, 0.15);
+                    color: #2ecc71;
+                    padding: 10px 24px;
+                    border-radius: 10px;
+                    display: inline-block;
+                    font-size: 22px;
+                    font-weight: bold;
+                  "
+                >
+                  Student Registration Form
+                </div>
+
+                <div class="project-technologies">
+                  <span>React</span>
+                  <span>React icons</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact" id="contact">
+      <div class="oper">
+        <div class="contact">
+          <h2 class="font-ops">Contact Me!</h2>
+        </div>
+        <div class="line"></div>
+      </div>
+
+      <div class="neechay">
+        <form action="">
+          <input type="text" placeholder="Name" />
+
+          <input type="text" placeholder="Email" />
+
+          <textarea name="message" id="" placeholder="Enter Your Message...">
+          </textarea>
+
+          <button>Submit</button>
+        </form>
+      </div>
+    </div>
+    <a href="#top">
+      <img
+        src="https://images.emojiterra.com/google/noto-emoji/v2.034/512px/1f680.png"
+        alt=""
+        class="rocket"
+      />
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+      let hamburger = document.querySelector(".hamburger");
+      let menuItems = document.querySelector(".menu-items");
+      let cross = document.querySelector(".cross");
+      let list = document.querySelector(".list");
+      let changingText = document.querySelector("#changing-text");
+
+      let roles = [
+        "Student",
+        "Enthusiast",
+        "Tech Nerd",
+        "Web Designer",
+        "Web Developer",
+        "PHP/Laravel Developer",
+        "Node.js Developer",
+        "MERN Stack Developer",
+      ];
+
+      let roleIndex = 0;
+      let charIndex = 0;
+      let isDelete = false;
+
+      const typeEffect = () => {
+        // roles array mein se roleIndex ki position wala current role select karo.
+        // Example: agar roleIndex = 0 hai to "Student" select hoga.
+        let currRole = roles[roleIndex];
+        if (isDelete) {
+          charIndex--;
+        } else {
+          charIndex++;
+        }
+
+        // Current role ke sirf utne characters show karo jitna charIndex ki value hai.
+        changingText.textContent = currRole.slice(0, charIndex);
+
+        // Agar deleting mode ON hai to 50ms delay rakho (fast delete).
+        // Agar deleting mode OFF hai to 100ms delay rakho (normal typing).
+        let speed = isDelete ? 50 : 100;
+
+        // Jab poora word type ho jaye, 1.5 seconds pause karo aur deleting mode ON kar do
+        if (!isDelete && charIndex === currRole.length) {
+          speed = 1500;
+          isDelete = true;
+        }
+        // Jab deleting mode ON ho aur saare characters delete ho kar zero par aa jayein:
+        else if (isDelete && charIndex === 0) {
+          // Deleting mode OFF kar do, taake next word typing start ho sake.
+          isDelete = false;
+
+          // Next role par move karo (e.g. Student ke baad Enthusiast).
+          roleIndex++;
+
+          // Check karo ke kya hum array ke last role se aage nikal gaye hain?
+          if (roleIndex == roles.length) {
+            // Agar haan, to dobara first role (index 0) se start karo.
+            roleIndex = 0;
+          }
+          // Next role type karne se pehle 500ms ka pause do.
+          speed = 500;
+        }
+        // typeEffect() function ko dobara run karo, lekin speed variable ke mutabiq delay ke baad.
+        // Typing ke waqt 100ms, deleting ke waqt 50ms,
+        // poora word type hone par 1500ms aur next role se pehle 500ms ka pause hoga.
+        setTimeout(typeEffect, speed);
+      };
+      typeEffect();
+
+      hamburger.addEventListener("click", () => {
+        menuItems.classList.toggle("active");
+        cross.classList.toggle("active");
+        list.classList.toggle("active");
+      });
+      console.log(hamburger, menuItems, list);
+
+      // syntex of swipper for creating objects.
+
+      const swiper = new Swiper(".projectsSwiper", {
+        initialSlide: 0,
+        slidesPerView: 2,
+        centeredSlides: true,
+        loop: true,
+        spaceBetween: 20,
+        speed: 600,
+
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+        },
+      });
+      lucide.createIcons();
+
+      const projectCards = document.querySelectorAll(".project-card");
+      projectCards.forEach((projectCard) => {
+        const projectDetails = projectCard.querySelector(".project-details");
+
+        projectCard.addEventListener("mouseenter", () => {
+          projectDetails.classList.remove("hide");
+        });
+        projectCard.addEventListener("mouseleave", () => {
+          projectDetails.classList.add("hide");
+        });
+      });
+    </script>
+  </body>
+</html>
